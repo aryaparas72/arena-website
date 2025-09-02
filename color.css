@@ -1,0 +1,21 @@
+h1{
+    color: red;
+}
+p{
+    /* background-color: yellow; */
+    color: red;
+}
+
+/* #one{
+    background-color: aquamarine;
+}
+#two{
+    background-color: tomato;
+}
+#three{
+    background-color: navajowhite;
+} */
+
+.main{
+    background-color: tomato;
+}
